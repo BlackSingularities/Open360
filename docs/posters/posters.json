@@ -11,12 +11,54 @@
       "title": "Cała sfera *w jednym zdjęciu*",
       "lead": "Wodzisz telefonem, a panorama 360° składa się na ekranie na żywo. Potem oglądasz ją jako perspektywę, małą planetę albo tunel.",
       "shots": [
-        { "src": "../screenshots/android/02-perspektywa.png", "caption": "Perspektywa" },
-        { "src": "../screenshots/android/03-mala-planeta.png", "caption": "Mała planeta" },
-        { "src": "../screenshots/android/04-tunel.png", "caption": "Tunel" }
+        {
+          "src": "../screenshots/android/02-perspektywa.png",
+          "caption": "Perspektywa"
+        },
+        {
+          "src": "../screenshots/android/03-mala-planeta.png",
+          "caption": "Mała planeta"
+        },
+        {
+          "src": "../screenshots/android/04-tunel.png",
+          "caption": "Tunel"
+        }
       ],
-      "features": ["zszywanie na GPU na żywo", "płótno od 2K do 16K", "odrzucanie rozmazanych klatek", "metadane GPano", "eksport JPEG"],
-      "meta": "Android 10 lub nowszy"
+      "features": [
+        "zszywanie na GPU na żywo",
+        "płótno od 2K do 16K",
+        "odrzucanie rozmazanych klatek",
+        "metadane GPano",
+        "eksport JPEG"
+      ],
+      "meta": "Android 10 lub nowszy",
+      "en": {
+        "file": "android-en.png",
+        "title": "The whole sphere *in one photo*",
+        "lead": "Sweep the phone around and the 360° panorama builds up on screen live. Then view it as a perspective, a little planet or a tunnel.",
+        "features": [
+          "live GPU stitching",
+          "canvas from 2K to 16K",
+          "blurry frames rejected",
+          "GPano metadata",
+          "JPEG export"
+        ],
+        "meta": "Android 10 or newer",
+        "shots": [
+          {
+            "caption": "Perspective"
+          },
+          {
+            "caption": "Little planet"
+          },
+          {
+            "caption": "Tunnel"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "360° spherical panoramas"
+  }
 }
