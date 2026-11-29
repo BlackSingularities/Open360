@@ -1,14 +1,27 @@
-# Open360
+<!-- header:start -->
+<h1 align="center">Open360</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/android.png" alt="Open360 – Android" width="460">
+  <a href="https://redzikowski.com/portfolio/open360"><img src="docs/readme/icon.png" alt="Open360" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/open360">redzikowski.com/portfolio/open360</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Wodzisz telefonem, a sfera wypełnia się na ekranie w czasie rzeczywistym. Zapisujesz w dowolnej chwili.</strong><br>
+  <em>Sweep the phone around and the sphere fills in on screen in real time. Save whenever you like.</em>
+</p>
 
-<img src="artwork/app-icon.png" alt="Open360" width="128" />
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/open360"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/Open360?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Android 10+" src="https://img.shields.io/badge/Android-10%2B-34A853">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Malowanie panoramy na żywo z podglądem kadru" width="260">
+  <img src="docs/readme/screenshot-2.webp" alt="Open360 – Perspektywa (Android)" width="260">
+  <img src="docs/readme/screenshot-3.webp" alt="Open360 – Mała planeta (Android)" width="260">
+</p>
+<!-- header:end -->
 
 Panoramy 360° na żywo z aparatu telefonu (Android 10+). Wodzisz telefonem, a sfera wypełnia się na ekranie w czasie rzeczywistym — nie trzeba robić całej sfery, zapisujesz w dowolnej chwili.
 
@@ -42,3 +55,13 @@ Metody łączenia klatek, ważenie od brzegu kadru i wyrównanie ekspozycji są 
 **Pomysł i wykonanie: Adam Rędzikowski · [redzikowski.com](https://redzikowski.com)**
 
 <a href="https://buycoffee.to/adamredzikowski" target="_blank"><img src="https://buycoffee.to/static/img/share/share-button-dark--pl.png" style="width: 351px; height: 92px" width="351" height="92" alt="Postaw kawę dla adamredzikowski na buycoffee.to"></a>
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/android.png" alt="Open360 – Android" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/open360">redzikowski.com/portfolio/open360</a></p>
+<!-- posters:end -->
