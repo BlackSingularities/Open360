@@ -25,6 +25,7 @@ import androidx.compose.ui.unit.sp
 
 const val AUTHOR_URL = "https://redzikowski.com"
 const val COFFEE_URL = "https://buycoffee.to/adamredzikowski"
+const val PAYPAL_URL = "https://paypal.me/AdamRedzikowski"
 
 /** Jednolita stopka autorska – ta sama treść w aplikacji i na stronie. */
 @Composable
@@ -77,6 +78,19 @@ fun Credits(modifier: Modifier = Modifier) {
             Text("☕", fontSize = 16.sp)
             Spacer(Modifier.width(8.dp))
             Text("Postaw kawę na buycoffee.to", color = Palette.OnCoffee, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+        }
+        Spacer(Modifier.height(8.dp))
+        Row(
+            Modifier
+                .pressable("Wesprzyj przez PayPal") { runCatching { uri.openUri(PAYPAL_URL) } }
+                .heightIn(min = 46.dp)
+                .clip(RoundedCornerShape(50))
+                .background(androidx.compose.ui.graphics.Color(0xFF0070BA))
+                .padding(horizontal = 20.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.Center,
+        ) {
+            Text("Wesprzyj przez PayPal", color = androidx.compose.ui.graphics.Color.White, fontWeight = FontWeight.Bold, fontSize = 14.sp)
         }
     }
 }
